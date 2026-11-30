@@ -22,7 +22,7 @@ My development activity is distributed across multiple GitHub accounts for perso
 | Account | Focus |
 | --- | --- |
 | [Personal GitHub](https://github.com/aLLod1n) | Personal projects, open-source development, and experiments |
-| [Professional GitHub](https://github.com/KvejoMF) | Enterprise development at MikMak / Swaven |
+| [Professional GitHub](https://github.com/bezhankalichava-mikmak) | Enterprise development at MikMak / Swaven |
 | [Aviafy GitHub](https://github.com/aviafy) | SaaS development, CRM architecture, and AI engineering |
 
 Most of my professional and SaaS development takes place in private repositories.
