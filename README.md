@@ -5,6 +5,8 @@
 
 TypeScript · React · Next.js · Node.js · NestJS · .NET · AWS
 
+🌐 [Portfolio](https://bekalichava.com) · [LinkedIn](https://www.linkedin.com/in/bezhan-kalichava/) · [Email](mailto:bekalichava22@gmail.com)
+
 I'm a Full-Stack Software Engineer with experience building, scaling, and maintaining production-ready applications across frontend and backend systems.
 
 My expertise spans enterprise software, SaaS platforms, AI engineering, LLM integrations, and Web3 solutions. I enjoy solving complex technical challenges and taking ownership of products from initial concept to production.
@@ -189,6 +191,7 @@ My GitHub activity spans multiple accounts, organizations, and private repositor
 ## 📫 Let's Connect
 
 Open to Full-Stack, Backend, and AI Engineering opportunities, as well as innovative product collaborations.
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white)](https://bekalichava.com)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/bezhan-kalichava/)
 
