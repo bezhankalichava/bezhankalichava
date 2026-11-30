@@ -76,19 +76,23 @@ Founded and built an AI-powered CRM and business automation platform for the tou
 
 ### [Aviafy](https://myaviafy.com)
 
-AI-powered CRM and business automation platform for travel agencies and tour operators.
+AI-powered CRM and business automation platform for travel agencies and tour operators. Co-founded and developed from concept to production.
 
 **Technologies:** React, Next.js, Node.js, Express.js, MongoDB, WebSockets, LLM APIs.
 
-### [HyperPay](https://www.npmjs.com/package/@hypersokrat/hyper-pay)
+### [MikMak](https://mikmak.com)
 
-An npm library simplifying cryptocurrency payment integration into web applications.
+Global enterprise e-commerce platform built on a widget-based and microservice architecture. Contributed to full-stack development, performance optimization, accessibility, localization, and production system maintenance.
+
+**Technologies:** React, Vue.js, TypeScript, Node.js, C#/.NET, AWS, CI/CD.
+
+### [HyperPay](https://hyperpay.solutions)
+
+Cryptocurrency payment solution and npm library simplifying secure wallet-to-wallet payment integration into web applications.
 
 **Technologies:** React, Node.js, Web3.js, Smart Contract Integration.
 
-### [Zaimyinfo.kz](https://www.zaimyinfo.kz)
-
-Financial comparison platform designed for the Kazakhstan market.
+[View npm package](https://www.npmjs.com/package/@hypersokrat/hyper-pay)
 
 ---
 
